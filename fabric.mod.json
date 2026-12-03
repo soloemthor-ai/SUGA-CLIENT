@@ -1,0 +1,25 @@
+﻿{
+  "schemaVersion": 1,
+  "id": "suga_client",
+  "version": "2.0.0",
+  "name": "SUGA CLIENT",
+  "description": "Premium SUGA CLIENT UI for Minecraft 1.16.5",
+  "authors": ["SUGA"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.suga.client.SugaClientMod"
+    ]
+  },
+  "mixins": [
+    "suga_client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "minecraft": "1.16.5",
+    "java": ">=8",
+    "fabric-api": "*"
+  },
+  "icon": "assets/suga_client/textures/gui/icons/app-icon.png"
+}
+
